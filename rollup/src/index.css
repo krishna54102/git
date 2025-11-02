@@ -1,0 +1,165 @@
+.hero {
+  border: 2px solid;
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 70px;
+  background: white;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  border: 2px solid;
+  flex: 1;
+  max-width: 700px;
+  margin: 60px right;
+  
+}
+
+.hero-text h1 {
+ border: 2px solid;
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #1f2937;
+  margin-bottom: 24px;
+}
+
+.hero-text .highlight {
+  color: #ec4d37;
+}
+
+.hero-text p {
+  font-size: 20px;
+  color: #4b5563;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn.primary {
+  background-color: #3b5bdb;
+  color: white;
+}
+
+.btn.primary:hover {
+  background-color: #364fc7;
+}
+
+.btn.secondary {
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+.btn.secondary:hover {
+  background-color: #e5e7eb;
+}
+
+.hero-logo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.hero-logo img {
+  width: 320px;
+  max-width: 100%;
+  filter: drop-shadow(0 0 60px rgba(131, 52, 41, 0.3));
+}
+
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-logo {
+    margin-top: 2rem;
+  }
+}
+
+
+  
+/* Global reset and base styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9fb;
+  color: #333;
+}
+
+/* Grid layout for features */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 3rem 4rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Individual card styles */
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1.75rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Icon styling */
+.icon {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+/* Title styling */
+.card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: #111827;
+}
+
+/* Description text */
+.card p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+/* Link styling */
+.card a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #2563eb;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
