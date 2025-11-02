@@ -1,5 +1,5 @@
 .hero {
-  border: 2px solid;
+  /* border: 2px solid; */
   width: 90%;
   display: flex;
   align-items: center;
@@ -10,7 +10,7 @@
 }
 
 .hero-text {
-  border: 2px solid;
+  /* border: 2px solid; */
   flex: 1;
   max-width: 700px;
   margin: 60px right;
@@ -18,7 +18,7 @@
 }
 
 .hero-text h1 {
- border: 2px solid;
+ /* border: 2px solid; */
   font-size: 64px;
   font-weight: 800;
   line-height: 1.2;
