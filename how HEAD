@@ -1,0 +1,35 @@
+[33mcommit dc490f366e25d6df7a61830949ba283a6590f1c9[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: krishna54102 <vadithyakrishnaprasad60@gmail.com>
+Date:   Mon Nov 3 00:05:15 2025 +0530
+
+    Initial commit
+
+[1mdiff --git a/rollup/src/index.css b/rollup/src/index.css[m
+[1mindex b39bed7..bf4d316 100644[m
+[1m--- a/rollup/src/index.css[m
+[1m+++ b/rollup/src/index.css[m
+[36m@@ -1,5 +1,5 @@[m
+ .hero {[m
+[31m-  border: 2px solid;[m
+[32m+[m[32m  /* border: 2px solid; */[m
+   width: 90%;[m
+   display: flex;[m
+   align-items: center;[m
+[36m@@ -10,7 +10,7 @@[m
+ }[m
+ [m
+ .hero-text {[m
+[31m-  border: 2px solid;[m
+[32m+[m[32m  /* border: 2px solid; */[m
+   flex: 1;[m
+   max-width: 700px;[m
+   margin: 60px right;[m
+[36m@@ -18,7 +18,7 @@[m
+ }[m
+ [m
+ .hero-text h1 {[m
+[31m- border: 2px solid;[m
+[32m+[m[32m /* border: 2px solid; */[m
+   font-size: 64px;[m
+   font-weight: 800;[m
+   line-height: 1.2;[m
